@@ -1,0 +1,201 @@
+/* --- АНИМАЦИИ --- */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+    filter: blur(3px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.98);
+  }
+}
+
+@keyframes moveUp {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-120px);
+    opacity: 0;
+  }
+}
+
+/* --- HEADER --- */
+header.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 165px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 60px;
+
+  /* более глубокий фон с мягким бликом сверху */
+  background: linear-gradient(180deg, #3a3a3a 0%, #242424 70%, #1a1a1a 100%);
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.55);
+
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  z-index: 100;
+  transition: opacity 0.8s ease-in-out, background 0.4s ease;
+}
+
+/* лёгкий подсвет для контраста серых иконок */
+header.navbar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top center, rgba(255,255,255,0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* логотип */
+.logo {
+  flex-shrink: 0;
+}
+.logo img {
+  height: 100px;
+  width: auto;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 0, 0.3));
+}
+.logo img:hover {
+  transform: scale(1.07);
+  filter: drop-shadow(0 0 10px rgba(255, 255, 0, 0.5));
+}
+
+/* центрируем меню */
+.header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.menu {
+  display: flex;
+  gap: 55px;
+}
+
+/* кнопки */
+.tool img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  cursor: pointer;
+  margin-top: 13px;
+
+  /* мягкий контур в круге */
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.12);
+  padding: 10px;
+
+  /* легкая подсветка и плавность */
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.04);
+}
+
+.tool img:hover {
+  transform: translateY(-4px) scale(1.08);
+  border-color: rgba(255, 215, 0, 0.6); /* тёплый золотистый */
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.4);
+}
+
+/* --- ОСНОВА --- */
+body {
+   background: linear-gradient(180deg, #f3f6ff, #ffffff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+}
+
+.Welcome {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.move-up {
+  animation: moveUp 1s ease-in-out forwards;
+}
+
+.iinSection {
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+.catalog-wrapper {
+  width: 100%;
+  display: block; /* чтобы не наследовал flex */
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  justify-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* адаптивная сетка */
+  gap: 150px; /* расстояние между карточками */
+  padding: 100px;
+  justify-items: center; /* выравнивание по центру */
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.card {
+  background: #2b2b2b;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+  max-width: 250px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3 {
+  color: #fff;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+}

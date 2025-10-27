@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LiteInstrument</title>
+  <link rel="stylesheet" href="style.css">
+    <div class="empty"></div> <!-- пустышка для баланса -->
+</head>
+<header class="navbar" style="opacity: 0; display: none;">
+  <div class="logo">
+     <img src="images/logo.png" alt="Логотип">
+  </div>
+
+  <div class="header-center">
+    <nav class="menu">
+      <a href="#" class="tool" data-category="all"><img src="images/0.png" alt="показать все"></a>
+      <a href="#" class="tool" data-category="electro"><img src="images/1.png" alt="Электро инструмент"></a>
+      <a href="#" class="tool" data-category="acc"><img src="images/2.png" alt="Аккумуляторный инструмент"></a>
+      <a href="#" class="tool" data-category="weld"><img src="images/3.png" alt="Сварочное оборудование"></a>
+      <a href="#" class="tool" data-category="benzo"><img src="images/4.png" alt="Бензиновая техника"></a>
+      <a href="#" class="tool" data-category="heavy"><img src="images/5.png" alt="Тяжелая Техника"></a>
+      <a href="#" class="tool" data-category="paint"><img src="images/6.png" alt="Покрасочная техника"></a>
+      <a href="#" class="tool" data-category="home"><img src="images/7.png" alt="Бытовая техника"></a>
+    </nav>
+  </div>
+</header>
+
+<body>
+  <h1 class="Welcome" id="w1">Здравствуйте!</h1>
+  <h2 class="Welcome" id="w2">Сайт по аренде инструментов в Астане</h2>
+
+  <div class="iinSection">
+    <input type="text" id="iininput" placeholder="введите ИИН">
+    <button type="button" id="iinbutton">отправить</button>
+  <p id="iinSectionText"></p>
+  </div>
+  <div class="catalog">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Перфоратор Энергомаш Пр-1850",
+    "category": "electro",
+    "image": "images/t1.png",
+    "price":"3000"
+  },
+  {
+    "name": "Аккумуляторная УШМ Болгарка Alteco",
+    "category": "acc",
+    "image": "images/t2.png",
+    "price":"3000"
+  },
+  {
+    "name": "Полуавтоматический Сварочный Аппарат РЕСАНТА",
+    "category": "weld",
+    "image": "images/t3.png",
+    "price":"5000"
+  },
+  {
+    "name": "Бензиновый Генератор Alteco 5.5КвТ",
+    "category": "heavy",
+    "image": "images/t4.png",
+    "price":"7000"
+  },
+  {
+    "name": "Бензопила Hanskoneer",
+    "category": "benzo",
+    "image": "images/t5.png",
+    "price":"9000"
+  },
+  {
+    "name": "Краскопульт OxyProp 595",
+    "category": "paint",
+    "image": "images/t6.png",
+    "price":"10000"
+  },
+  {
+    "name": "Пылесос Makita 30L",
+    "category": "home",
+    "image": "images/t7.png",
+    "price":"4500"
+  }
+]
